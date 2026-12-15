@@ -23,7 +23,8 @@ Every role trusts Sweet's account, optionally conditioned on `sts:ExternalId`.
 
 ```hcl
 module "sweet" {
-  source = "github.com/sweet-security/terraform-aws-organization"
+  source  = "sweet-security/organization/aws"
+  version = "~> 1.0"
 
   org_root_id = "r-xxxx"
 
